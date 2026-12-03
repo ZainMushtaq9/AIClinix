@@ -1,0 +1,214 @@
+{% extends "disease_page.html" %}
+{% block page%}
+
+
+<bar><bar><bar><bar><bar>
+
+
+    <style>
+        /* Improved Blog Styles */
+        .blog-detail {
+            padding: 50px 0;
+            font-family: 'Raleway', sans-serif;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .blog-post header h1 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            margin-bottom: 25px;
+            color: #6c757d;
+            font-size: 0.95em;
+        }
+
+        .post-thumbnail img {
+    width: 100%;
+    max-width: 800px; 
+    height: auto;      
+    max-height: 420px; 
+    object-fit: cover;  
+    margin: 0 auto;    
+    display: block;    
+        }
+
+        .post-thumbnail img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .post-content {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #495057;
+        }
+
+        .post-content h2 {
+            color: #2c3e50;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+        }
+
+        .symptoms ul {
+            columns: 2;
+            column-gap: 30px;
+        }
+
+        .symptoms li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            break-inside: avoid;
+        }
+
+        .technical-details {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .call-to-action {
+            background: #3498db;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #3498db;
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+
+
+    <!-- Blog Content -->
+    <section class="blog-detail">
+        <div class="container">
+            <div class="blog-post">
+                <header>
+                    <h1>Understanding Liver Diseases: Prevention and Early Detection</h1>
+                    <div class="post-meta">
+                        <span class="date"><i class="fa fa-calendar"></i> May 15, 2023</span>
+                        <span class="author"><i class="fa fa-user"></i> By Dr. Sarah Johnson</span>
+                    </div>
+                </header>
+                
+                <div class="post-thumbnail">
+                    <img src="{{ url_for('static', filename='images/blog/liver-health.jpg') }}" 
+                         alt="Liver Health Diagram">
+                </div>
+
+                <div class="post-content">
+                    <h2>Introduction to Liver Health</h2>
+                    <p>The liver is one of the most vital organs in the human body, responsible for over 500 essential functions including detoxification, protein synthesis, and production of biochemicals necessary for digestion. Maintaining liver health is crucial for overall well-being.</p>
+
+                    <h2>Common Liver Diseases</h2>
+                    <p>Liver diseases can range from temporary infections to life-long chronic conditions. Some of the most common include:</p>
+                    <div class="symptoms">
+                        <ul>
+                            <li>Hepatitis (A, B, C)</li>
+                            <li>Cirrhosis</li>
+                            <li>Non-alcoholic fatty liver disease (NAFLD)</li>
+                            <li>Liver cancer</li>
+                            <li>Alcoholic liver disease</li>
+                            <li>Genetic disorders</li>
+                        </ul>
+                    </div>
+
+                    <h2>AI in Liver Disease Detection</h2>
+                    <div class="technical-details">
+                        <h3>Key Parameters Analyzed by Our AI Model:</h3>
+                        <table>
+                            <tr>
+                                <th>Parameter</th>
+                                <th>Normal Range</th>
+                                <th>Significance</th>
+                            </tr>
+                            <tr>
+                                <td>Bilirubin</td>
+                                <td>0.1-1.2 mg/dL</td>
+                                <td>Indicator of liver function</td>
+                            </tr>
+                            <tr>
+                                <td>Albumin</td>
+                                <td>3.4-5.4 g/dL</td>
+                                <td>Protein produced by the liver</td>
+                            </tr>
+                            <tr>
+                                <td>ALT</td>
+                                <td>7-55 U/L</td>
+                                <td>Liver enzyme indicating damage</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <h2>Prevention Strategies</h2>
+                    <ol>
+                        <li>Maintain a healthy weight through balanced diet</li>
+                        <li>Limit alcohol consumption to recommended levels</li>
+                        <li>Practice safe hygiene to prevent hepatitis</li>
+                        <li>Get vaccinated for hepatitis A and B</li>
+                        <li>Regular health check-ups and screenings</li>
+                    </ol>
+
+                    <div class="call-to-action">
+                        <p>Concerned about your liver health? Try our AI assessment tool:</p>
+                        <a href="/liver" class="btn-primary">Check Liver Health Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/jquery.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/bootstrap.min.js') }}"></script>
+    {% endblock %}

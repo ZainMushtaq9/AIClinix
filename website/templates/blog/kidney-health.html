@@ -1,0 +1,210 @@
+{% extends "disease_page.html" %}
+{% block page%}
+
+
+<bar><bar><bar><bar><bar>
+
+
+
+
+    <style>
+        /* Maintain same styles as original */
+        .blog-detail {
+            padding: 50px 0;
+            font-family: 'Raleway', sans-serif;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .blog-post header h1 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            margin-bottom: 25px;
+            color: #6c757d;
+            font-size: 0.95em;
+        }
+
+        .post-thumbnail img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            max-height: 420px;
+            object-fit: cover;
+            margin: 0 auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .post-content {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #495057;
+        }
+
+        .post-content h2 {
+            color: #2c3e50;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+        }
+
+        .symptoms ul {
+            columns: 2;
+            column-gap: 30px;
+        }
+
+        .symptoms li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            break-inside: avoid;
+        }
+
+        .technical-details {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .call-to-action {
+            background: #3498db;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #3498db;
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+
+   
+
+    <!-- Blog Content -->
+    <section class="blog-detail">
+        <div class="container">
+            <div class="blog-post">
+                <header>
+                    <h1>Understanding Kidney Diseases: Early Detection & Management</h1>
+                    <div class="post-meta">
+                        <span class="date"><i class="fa fa-calendar"></i> May 15, 2023</span>
+                        <span class="author"><i class="fa fa-user"></i> By Dr. Emily Carter, Nephrologist</span>
+                    </div>
+                </header>
+                
+                <div class="post-thumbnail">
+                    <img src="{{ url_for('static', filename='images/blog/kidney-health.jpg') }}" 
+                         alt="Kidney Anatomy Illustration">
+                </div>
+
+                <div class="post-content">
+                    <h2>Understanding Kidney Function</h2>
+                    <p>The kidneys are vital bean-shaped organs that filter waste products, excess water, and impurities from the blood. They also regulate pH, salt, and potassium levels while producing hormones that manage blood pressure.</p>
+
+                    <h2>Common Kidney Disorders</h2>
+                    <div class="symptoms">
+                        <ul>
+                            <li>Chronic Kidney Disease (CKD)</li>
+                            <li>Acute Kidney Injury (AKI)</li>
+                            <li>Kidney Stones</li>
+                            <li>Polycystic Kidney Disease</li>
+                            <li>Glomerulonephritis</li>
+                            <li>Urinary Tract Infections</li>
+                        </ul>
+                    </div>
+
+                    <h2>AI in Kidney Disease Detection</h2>
+                    <div class="technical-details">
+                        <h3>Key Diagnostic Parameters:</h3>
+                        <table>
+                            <tr>
+                                <th>Parameter</th>
+                                <th>Normal Range</th>
+                                <th>Significance</th>
+                            </tr>
+                            <tr>
+                                <td>Serum Creatinine</td>
+                                <td>0.6-1.2 mg/dL</td>
+                                <td>Kidney filtration rate</td>
+                            </tr>
+                            <tr>
+                                <td>GFR</td>
+                                <td>>90 mL/min</td>
+                                <td>Kidney function indicator</td>
+                            </tr>
+                            <tr>
+                                <td>Albumin/Creatinine Ratio</td>
+                                <td><30 mg/g</td>
+                                <td>Protein leakage marker</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <h2>Prevention Strategies</h2>
+                    <ol>
+                        <li>Maintain healthy blood pressure</li>
+                        <li>Control blood sugar levels</li>
+                        <li>Stay hydrated with water</li>
+                        <li>Limit salt and protein intake</li>
+                        <li>Avoid NSAID overuse</li>
+                    </ol>
+
+                    <div class="call-to-action">
+                        <p>Concerned about kidney health? Get instant assessment:</p>
+                        <a href="/kidney" class="btn-primary">Check Kidney Health Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/jquery.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/bootstrap.min.js') }}"></script>
+    {% endblock %}
