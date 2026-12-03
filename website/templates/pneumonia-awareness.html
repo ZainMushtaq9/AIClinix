@@ -1,0 +1,211 @@
+<!-- this is pneiumia_awarness.html  -->
+{% extends "disease_page.html" %}
+{% block page%}
+
+
+<bar><bar><bar><bar><bar>
+    <style>
+        /* Maintain same styles as original */
+        .blog-detail {
+            padding: 50px 0;
+            font-family: 'Raleway', sans-serif;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .blog-post header h1 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            margin-bottom: 25px;
+            color: #6c757d;
+            font-size: 0.95em;
+        }
+
+        .post-thumbnail img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            max-height: 420px;
+            object-fit: cover;
+            margin: 0 auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .post-content {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #495057;
+        }
+
+        .post-content h2 {
+            color: #2c3e50;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+        }
+
+        .symptoms ul {
+            columns: 2;
+            column-gap: 30px;
+        }
+
+        .symptoms li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            break-inside: avoid;
+        }
+
+        .technical-details {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .call-to-action {
+            background: #3498db;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #3498db;
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+
+
+    <!-- Blog Content -->
+    <section class="blog-detail">
+        <div class="container">
+            <div class="blog-post">
+                <header>
+                    <h1>Understanding Pneumonia: Detection & Prevention Strategies</h1>
+                    <div class="post-meta">
+                        <span class="date"><i class="fa fa-calendar"></i> May 15, 2023</span>
+                        <span class="author"><i class="fa fa-user"></i> By Dr. Michael Chen, Pulmonologist</span>
+                    </div>
+                </header>
+                
+                <div class="post-thumbnail">
+                    <img src="{{ url_for('static', filename='images/blog/pneumonia-awareness.jpg') }}" 
+                         alt="Pneumonia Lung Illustration">
+                </div>
+
+                <div class="post-content">
+                    <h2>What is Pneumonia?</h2>
+                    <p>Pneumonia is an inflammatory condition of the lung affecting primarily the small air sacs (alveoli). It can be caused by various microorganisms, including bacteria, viruses, and fungi, leading to symptoms like cough, fever, and breathing difficulties.</p>
+
+                    <h2>Types of Pneumonia</h2>
+                    <div class="symptoms">
+                        <ul>
+                            <li>Community-Acquired Pneumonia (CAP)</li>
+                            <li>Hospital-Acquired Pneumonia (HAP)</li>
+                            <li>Ventilator-Associated Pneumonia (VAP)</li>
+                            <li>Aspiration Pneumonia</li>
+                            <li>Walking Pneumonia (Atypical)</li>
+                            <li>COVID-19 Associated Pneumonia</li>
+                        </ul>
+                    </div>
+
+                    <h2>AI in Pneumonia Detection</h2>
+                    <div class="technical-details">
+                        <h3>Key Diagnostic Parameters:</h3>
+                        <table>
+                            <tr>
+                                <th>Parameter</th>
+                                <th>Normal Range</th>
+                                <th>Significance</th>
+                            </tr>
+                            <tr>
+                                <td>White Blood Cells</td>
+                                <td>4,500-11,000/μL</td>
+                                <td>Infection indicator</td>
+                            </tr>
+                            <tr>
+                                <td>CRP Level</td>
+                                <td><10 mg/L</td>
+                                <td>Inflammation marker</td>
+                            </tr>
+                            <tr>
+                                <td>Oxygen Saturation</td>
+                                <td>95-100%</td>
+                                <td>Respiratory function</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <h2>Prevention Measures</h2>
+                    <ol>
+                        <li>Get vaccinated (Pneumococcal, Influenza)</li>
+                        <li>Practice regular hand hygiene</li>
+                        <li>Avoid smoking and air pollutants</li>
+                        <li>Maintain good respiratory hygiene</li>
+                        <li>Manage chronic health conditions</li>
+                    </ol>
+
+                    <div class="call-to-action">
+                        <p>Concerned about respiratory symptoms? Get instant assessment:</p>
+                        <a href="/pneumonia" class="btn-primary">Check Pneumonia Risk Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/jquery.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/bootstrap.min.js') }}"></script>
+
+
+
+
+    
+{% endblock %}
